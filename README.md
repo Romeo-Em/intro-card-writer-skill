@@ -1,3 +1,4 @@
+
 # Intro card writer skill
 
 An agent skill for writing the content of empty-state intro cards shown to
@@ -6,6 +7,7 @@ diagram on the right. This skill covers the left-side text and a one-line
 diagram caption. It does not design the diagram.
 
 ## What it produces
+<img width="1035" height="616" alt="SPIFFE" src="https://github.com/user-attachments/assets/63394514-b24f-44ce-9c1a-42104ed6f399" />
 
 - Title (for example, `Welcome to Namespaces`)
 - Badges (setup time, Optional, Beta, Enterprise)
